@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Memory Card Game</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-r from-blue-200 to-blue-200 w-full min-h-screen flex items-center justify-center">
+  <div class="bg-gray-100 rounded-xl shadow-xl max-w-2xl w-full mx-auto px-6 py-8 flex flex-col items-center">
+    <header class="w-full flex flex-col items-center mb-6">
+      <h1 class="text-3xl font-bold text-blue-600 mb-3">Memory Card Game</h1>
+      <button id="restart-btn" class="py-2 px-5 bg-purple-600 text-white rounded font-semibold hover:bg-purple-700 transition mb-3">
+        Restart Game
+      </button>
+      <div id="message" class="text-lg text-green-700 font-medium hidden"></div>
+    </header>
+    <main class="w-full">
+      <div id="game-board" class="grid grid-cols-4 gap-4 justify-items-center">
+        <!-- JS generates cards here -->
+      </div>
+    </main>
+  </div>
+  <script src="card.js"></script>
+</body>
+</html>
